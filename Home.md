@@ -1,4 +1,4 @@
-Welcome to my semestral VIA project wiki!
+Welcome to my semestral VIA project "Daily Lunch Application" wiki!
 
 ## Description
 
