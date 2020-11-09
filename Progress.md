@@ -6,5 +6,7 @@ Přidání nuxt pluginů (hlavní funkce) pro axios, mapy a local storage: [Comm
 
 ## 12.11
 Založení css souborů: [Commit "Add assets"](https://github.com/rashcsve/via-project/commit/c54d5cd1d7326b81a2a89c4c51e322d4d63f5c36)
+
 Vytvoření vuex souborů: [Add vuex state files](https://github.com/rashcsve/via-project/commit/edea6a7ea71032bc4eb937bab779531e407d50d7)
+
 Dynamický výpis informace o získané restauraci (použití Zomato API) [Add zomato api and show the restaurant menu info](https://github.com/rashcsve/via-project/commit/8868f11befe9e0b9955dda1b35ef5ddc5198175f)
