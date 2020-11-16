@@ -10,3 +10,6 @@ Založení css souborů: [Commit "Add assets"](https://github.com/rashcsve/via-p
 Vytvoření vuex souborů: [Add vuex state files](https://github.com/rashcsve/via-project/commit/edea6a7ea71032bc4eb937bab779531e407d50d7)
 
 Dynamický výpis informace o získané restauraci (použití Zomato API) [Add zomato api and show the restaurant menu info](https://github.com/rashcsve/via-project/commit/8868f11befe9e0b9955dda1b35ef5ddc5198175f)
+
+### 19.11
+Vytvoření stránky "Add Menu" a formuláře k přidání menu [Add add menu page and form](https://github.com/rashcsve/via-project/commit/4dca4046beefc2678faf98c3939fd6a10378cc7b)
