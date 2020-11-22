@@ -13,3 +13,8 @@ Dynamický výpis informace o získané restauraci (použití Zomato API) [Add z
 
 ### 19.11
 Vytvoření stránky "Add Menu" a formuláře k přidání menu [Add add menu page and form](https://github.com/rashcsve/via-project/commit/4dca4046beefc2678faf98c3939fd6a10378cc7b)
+
+## 26.11
+Úprava stylu a logiky na stránce "Add Menu" [💄 Fix form styles and logic](https://github.com/rashcsve/via-project/commit/71b7570e569935add01c12305dd84052464ffa1d)
+
+Přidání mapy restaurací [✨ Add geolocation map](https://github.com/rashcsve/via-project/commit/5bc30fdc74667fb3240b57a01d767c3c2c331564)
