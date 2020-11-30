@@ -18,3 +18,6 @@ Vytvoření stránky "Add Menu" a formuláře k přidání menu [Add add menu pa
 Úprava stylu a logiky na stránce "Add Menu" [💄 Fix form styles and logic](https://github.com/rashcsve/via-project/commit/71b7570e569935add01c12305dd84052464ffa1d)
 
 Přidání mapy restaurací [✨ Add geolocation map](https://github.com/rashcsve/via-project/commit/5bc30fdc74667fb3240b57a01d767c3c2c331564)
+
+## 3.12
+Přidání backend složky a příprava základní Docker konfigurace [🔧 Add backend folder and basic docker configuration](https://github.com/rashcsve/via-project/commit/4d374532a69620b460e018a3dbbbc167d512dc6a)
