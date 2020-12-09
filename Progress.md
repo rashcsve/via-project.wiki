@@ -24,4 +24,5 @@ Přidání backend složky a příprava základní Docker konfigurace [🔧 Add 
 
 ## 10.12
 Vytvoření projektu a clusteru v MongoDB cloudu
+
 Zkoušení navázání komunikace python-mongoDB[🚧 Try to connect python and mongodb](https://github.com/rashcsve/via-project/commit/5b40cda4684a9529779948dd067755e6d7c63f37)
