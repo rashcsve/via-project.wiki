@@ -21,3 +21,7 @@ Přidání mapy restaurací [✨ Add geolocation map](https://github.com/rashcsv
 
 ## 3.12
 Přidání backend složky a příprava základní Docker konfigurace [🔧 Add backend folder and basic docker configuration](https://github.com/rashcsve/via-project/commit/4d374532a69620b460e018a3dbbbc167d512dc6a)
+
+## 10.12
+Vytvoření projektu a clusteru v MongoDB cloudu
+Zkoušení navázání komunikace python-mongoDB[🚧 Try to connect python and mongodb](https://github.com/rashcsve/via-project/commit/5b40cda4684a9529779948dd067755e6d7c63f37)
