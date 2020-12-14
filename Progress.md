@@ -14,15 +14,21 @@ Dynamický výpis informace o získané restauraci (použití Zomato API) [Add z
 ### 19.11
 Vytvoření stránky "Add Menu" a formuláře k přidání menu [Add add menu page and form](https://github.com/rashcsve/via-project/commit/4dca4046beefc2678faf98c3939fd6a10378cc7b)
 
-## 26.11
+### 26.11
 Úprava stylu a logiky na stránce "Add Menu" [💄 Fix form styles and logic](https://github.com/rashcsve/via-project/commit/71b7570e569935add01c12305dd84052464ffa1d)
 
 Přidání mapy restaurací [✨ Add geolocation map](https://github.com/rashcsve/via-project/commit/5bc30fdc74667fb3240b57a01d767c3c2c331564)
 
-## 3.12
+### 3.12
 Přidání backend složky a příprava základní Docker konfigurace [🔧 Add backend folder and basic docker configuration](https://github.com/rashcsve/via-project/commit/4d374532a69620b460e018a3dbbbc167d512dc6a)
 
-## 10.12
+### 10.12
 Vytvoření projektu a clusteru v MongoDB cloudu
 
 Zkoušení navázání komunikace python-mongoDB[🚧 Try to connect python and mongodb](https://github.com/rashcsve/via-project/commit/5b40cda4684a9529779948dd067755e6d7c63f37)
+
+### 17.12
+Příprava API [👽 Update backend part - app.py](https://github.com/rashcsve/via-project/commit/99af73bc6d064ea797736d2bd1e94ed2602bc4f1)
+
+Úprava frontendu pro posílání a výpis přidaných menu [🎨 Fix frontend to add new menus and read them
+](https://github.com/rashcsve/via-project/commit/f73df62161df25905d851dc1c530848353676ab4)
