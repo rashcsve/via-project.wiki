@@ -32,3 +32,6 @@ Příprava API [👽 Update backend part - app.py](https://github.com/rashcsve/v
 
 Úprava frontendu pro posílání a výpis přidaných menu [🎨 Fix frontend to add new menus and read them
 ](https://github.com/rashcsve/via-project/commit/f73df62161df25905d851dc1c530848353676ab4)
+
+### till now
+All other commits (more than 20)
