@@ -1,5 +1,7 @@
 Welcome to my semestral VIA project "Daily Lunch Application" wiki!
 
+[Link to the application](https://angry-meninsky-a246fa.netlify.app)
+
 ## Description
 
 This is a simple web application for showing lunch menus of selected restaurants in Prague built on REST API. The idea is to create a simple but beautiful web application where people could find or add daily menus of the restaurants near them.
